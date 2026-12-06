@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-06T07:36:33+00:00",
+  "fetched_at": "2026-12-06T17:53:10+00:00",
   "results": [
     {
       "name": "GitHub",
       "url": "https://github.com",
       "ok": true,
       "status": 200,
-      "latency_ms": 126,
+      "latency_ms": 264,
       "ssl_days_left": 52,
       "error": null
     },
@@ -15,7 +15,7 @@
       "url": "https://api.github.com",
       "ok": true,
       "status": 200,
-      "latency_ms": 123,
+      "latency_ms": 204,
       "ssl_days_left": 50,
       "error": null
     },
@@ -24,7 +24,7 @@
       "url": "https://www.githubstatus.com",
       "ok": true,
       "status": 200,
-      "latency_ms": 126,
+      "latency_ms": 170,
       "ssl_days_left": 47,
       "error": null
     },
@@ -33,7 +33,7 @@
       "url": "https://pypi.org",
       "ok": true,
       "status": 200,
-      "latency_ms": 121,
+      "latency_ms": 55,
       "ssl_days_left": 53,
       "error": null
     },
@@ -42,8 +42,8 @@
       "url": "https://registry.npmjs.org",
       "ok": true,
       "status": 200,
-      "latency_ms": 130,
-      "ssl_days_left": 45,
+      "latency_ms": 72,
+      "ssl_days_left": 44,
       "error": null
     },
     {
@@ -51,8 +51,8 @@
       "url": "https://www.python.org",
       "ok": true,
       "status": 200,
-      "latency_ms": 119,
-      "ssl_days_left": 70,
+      "latency_ms": 185,
+      "ssl_days_left": 69,
       "error": null
     },
     {
@@ -60,7 +60,7 @@
       "url": "https://www.wikipedia.org",
       "ok": true,
       "status": 200,
-      "latency_ms": 117,
+      "latency_ms": 154,
       "ssl_days_left": 27,
       "error": null
     },
@@ -69,7 +69,7 @@
       "url": "https://www.cloudflare.com",
       "ok": true,
       "status": 200,
-      "latency_ms": 135,
+      "latency_ms": 184,
       "ssl_days_left": 70,
       "error": null
     },
@@ -78,7 +78,7 @@
       "url": "https://www.mozilla.org",
       "ok": true,
       "status": 200,
-      "latency_ms": 14,
+      "latency_ms": 207,
       "ssl_days_left": 43,
       "error": null
     },
@@ -87,7 +87,7 @@
       "url": "https://www.kernel.org",
       "ok": true,
       "status": 200,
-      "latency_ms": 16,
+      "latency_ms": 164,
       "ssl_days_left": 144,
       "error": null
     },
@@ -96,7 +96,7 @@
       "url": "https://example.com",
       "ok": true,
       "status": 200,
-      "latency_ms": 18,
+      "latency_ms": 41,
       "ssl_days_left": 78,
       "error": null
     }
