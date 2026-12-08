@@ -1,17 +1,17 @@
 # Status
 
-_Last check 2026-12-07T22:53:19+00:00 UTC_
+_Last check 2026-12-08T10:56:38+00:00 UTC_
 
 | Site | State | Latency | Uptime today | SSL days left |
 |---|---|---|---|---|
-| GitHub | UP | 146 ms | 100.0% | 51 |
-| GitHub API | DOWN | 46 ms | 50.0% | 49 |
-| GitHub Status | UP | 130 ms | 100.0% | 46 |
-| PyPI | UP | 113 ms | 100.0% | 52 |
-| npm Registry | UP | 115 ms | 100.0% | 43 |
-| Python.org | UP | 112 ms | 100.0% | 68 |
-| Wikipedia | UP | 161 ms | 100.0% | 25 |
-| Cloudflare | UP | 226 ms | 100.0% | 68 |
-| Mozilla | UP | 45 ms | 100.0% | 42 |
-| Linux Kernel | UP | 48 ms | 100.0% | 143 |
-| Example | UP | 31 ms | 100.0% | 77 |
+| GitHub | UP | 76 ms | 100.0% | 50 |
+| GitHub API | UP | 64 ms | 100.0% | 48 |
+| GitHub Status | UP | 141 ms | 100.0% | 45 |
+| PyPI | UP | 67 ms | 100.0% | 51 |
+| npm Registry | UP | 76 ms | 100.0% | 43 |
+| Python.org | UP | 87 ms | 100.0% | 68 |
+| Wikipedia | UP | 86 ms | 100.0% | 25 |
+| Cloudflare | UP | 86 ms | 100.0% | 68 |
+| Mozilla | UP | 45 ms | 100.0% | 41 |
+| Linux Kernel | UP | 37 ms | 100.0% | 142 |
+| Example | UP | 28 ms | 100.0% | 76 |
